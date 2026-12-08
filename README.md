@@ -32,7 +32,7 @@ Substituir o controle manual de horários (caderno, WhatsApp, anotações soltas
 - React Native
 - Expo
 - React Navigation
-- Firebase(Firestore)
+- Firebase
 - JavaScript
 
 ---
@@ -71,7 +71,7 @@ npm install
 npx expo start
 ```
 
-Depois de iniciar, escaneie o QR Code exibido no terminal/navegador usando o aplicativo **Expo Go**.
+Depois de iniciar, escaneie o QR Code exibido no terminal usando o aplicativo **Expo Go**.
 
 ---
 
