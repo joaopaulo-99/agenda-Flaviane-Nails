@@ -1,7 +1,7 @@
 import React from 'react';
 
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { NavigationContainer } from '@react-navigation/native';
-import { createStackNavigator } from '@react-navigation/stack';
 
 import SplashScreen from './screens/client/SplashScreen';
 import ClientHomeScreen from './screens/client/ClientHomeScreen';
@@ -14,7 +14,7 @@ import ServicesScreen from './screens/admin/ServicesScreen';
 import LoginScreen from './screens/auth/LoginScreen';
 import RegisterScreen from './screens/auth/RegisterScreen';
 
-const Stack = createStackNavigator();
+const Stack = createNativeStackNavigator();
 
 export default function App() {
   return (
@@ -25,9 +25,8 @@ export default function App() {
           headerTitle: '',
           headerStyle: {
             backgroundColor: '#D4C3CB',
-            elevation: 0,
-            shadowOpacity: 0,
           },
+          headerShadowVisible: false,
           headerTintColor: '#333',
         }}
       >
@@ -43,7 +42,7 @@ export default function App() {
           name="Login"
           component={LoginScreen}
           options={{
-            title: 'Entrar',
+            headerTitle: 'Entrar',
           }}
         />
 
@@ -51,7 +50,7 @@ export default function App() {
           name="Register"
           component={RegisterScreen}
           options={{
-            title: 'Cadastrar',
+            headerTitle: 'Cadastrar',
           }}
         />
 
